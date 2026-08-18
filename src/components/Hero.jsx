@@ -1,44 +1,43 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect, useState } from "react";
 
 export default function Hero() {
   const [activeSlide, setActiveSlide] = useState(0);
 
   const slides = [
-    '/src/assets/hero-1.jpg',
-    '/src/assets/hero-2.jpg',
-    '/src/assets/hero-3.jpg'
+    "/src/assets/hero-1.jpg",
+    "/src/assets/hero-2.jpg",
+    "/src/assets/hero-3.jpg",
   ];
 
-  // Auto-play the slider slides every 5 seconds
+  // Auto Slider
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % slides.length);
     }, 5000);
+
     return () => clearInterval(interval);
   }, [slides.length]);
 
   return (
-    <section className="relative w-full max-w-[1200px] mx-auto px-6 md:px-16 h-[540px] md:h-[580px] flex flex-col justify-center overflow-hidden bg-white">
-      {/* =========================================================
-          HERO CLIP - EXACT GREEN MARKING PATH TRACING
-      ========================================================== */}
+    <section className="relative w-full max-w-[1120px] h-[528px] mx-auto mt-6 overflow-visible">
+      {/* SVG ClipPath Defs for Bottom-Left Cutout Notch Curve */}
       <svg className="absolute w-0 h-0 pointer-events-none" aria-hidden="true">
         <defs>
-          <clipPath id="hero-clip-shape" clipPathUnits="objectBoundingBox">
+          <clipPath id="travelHeroClip" clipPathUnits="objectBoundingBox">
             <path
               d="
-                M 0.03 0
-                C 0.013 0 0 0.013 0 0.03
-                L 0 0.80
-                C 0 0.83 0.012 0.85 0.035 0.85
-                L 0.065 0.85
-                C 0.08 0.85 0.095 0.865 0.11 0.89
-                L 0.16 0.95
-                C 0.175 0.97 0.195 1.0 0.23 1.0
-                L 0.970 1
-                C 0.987 1 1 0.987 1 0.970
-                L 1 0.030
-                C 1 0.013 0.987 0 0.970 0
+                M 0.035 0
+                C 0.015 0 0 0.018 0 0.045
+                L 0 0.76
+                C 0 0.79 0.015 0.81 0.04 0.81
+                L 0.165 0.81
+                C 0.185 0.81 0.20 0.83 0.215 0.865
+                L 0.245 0.955
+                C 0.258 0.985 0.275 1.0 0.30 1.0
+                L 0.965 1.0
+                C 0.985 1.0 1 0.982 1 0.955
+                L 1 0.045
+                C 1 0.018 0.985 0 0.965 0
                 Z
               "
             />
@@ -46,123 +45,103 @@ export default function Hero() {
         </defs>
       </svg>
 
-      {/* =========================================================
-          HERO IMAGE SLIDER WITH CLIP PATH
-      ========================================================== */}
-      <div 
+      {/* Main Hero Slider Container with Custom Clip Path */}
+      <div
         className="
           absolute
-          inset-x-6
-          md:inset-x-0
-          inset-y-0
+          inset-0
           overflow-hidden
-          shadow-2xl
-          z-0
-          rounded-t-[36px]
-          rounded-br-[36px]
           bg-white
-          [clip-path:url(#hero-clip-shape)]
-          [-webkit-clip-path:url(#hero-clip-shape)]
+          rounded-[30px]
+          shadow-[0_8px_25px_rgba(0,0,0,0.10)]
+          [clip-path:url(#travelHeroClip)]
+          [-webkit-clip-path:url(#travelHeroClip)]
         "
       >
-        {/* Background Images Slider */}
+        {/* Slides Background Images */}
         {slides.map((slide, index) => (
           <div
-            key={index}
+            key={slide}
             className={`
               absolute
               inset-0
               bg-cover
               bg-center
               transition-all
-              duration-1000
+              duration-[1000ms]
               ease-in-out
-              ${
-                index === activeSlide
-                  ? 'opacity-100 scale-100'
-                  : 'opacity-0 scale-105'
-              }
+              ${activeSlide === index ? "opacity-100 scale-100" : "opacity-0 scale-[1.03]"}
             `}
-            style={{ 
+            style={{
               backgroundImage: `url(${slide})`,
-              backgroundPosition: 'center 35%'
+              backgroundPosition: "center center",
             }}
           />
         ))}
 
-        {/* Dark Vignette Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-sky-900/60 via-sky-800/20 to-transparent z-10" />
-      </div>
+        {/* Gradient Blue Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#075985]/35 via-[#0284c7]/10 to-transparent z-10 pointer-events-none" />
 
-      {/* =========================================================
-          HERO CONTENT OVERLAYS
-      ========================================================== */}
-      <div className="relative z-20 flex flex-col items-start max-w-xl pl-4 md:pl-0">
         {/* Subtitle */}
-        <h2 className="text-white text-2xl md:text-[34px] font-extrabold tracking-tight mb-2 drop-shadow-md select-none">
+        <h2 className="absolute left-[132px] top-[196px] text-white text-[30px] leading-none font-extrabold tracking-[-0.5px] drop-shadow-[0_2px_4px_rgba(0,0,0,0.25)] z-20">
           Your Trusted Air
         </h2>
 
-        {/* Orange Ticketing Partner Banner */}
-        <div className="relative flex items-center mb-5 w-full">
-          <div className="absolute left-[-80px] right-[55%] h-6 border-y-[3.5px] border-[#f97316] opacity-90 z-0 pointer-events-none" />
-
-          <div className="bg-[#f97316] text-white text-3xl md:text-[40px] font-black tracking-wide py-2.5 px-6 md:py-3.5 md:px-8 rounded-r-md shadow-lg shadow-orange-500/20 relative z-10 select-none">
-            <h1>TICKETING PARTNER</h1>
+        {/* Orange Ticketing Banner */}
+        <div className="absolute left-0 top-[242px] w-[610px] h-[65px] z-20 pointer-events-none">
+          <div className="absolute left-0 top-[5px] w-[132px] h-[6px] bg-[#f97316]/70" />
+          <div className="absolute left-0 top-[40px] w-[62px] h-[3px] bg-[#f97316]/55" />
+          <div className="absolute left-[132px] top-0 h-[56px] bg-[#f97316] px-[18px] flex items-center">
+            <h1 className="text-white text-[38px] leading-[42px] font-black tracking-[-1px] whitespace-nowrap">
+              TICKETING PARTNER
+            </h1>
           </div>
         </div>
 
-        {/* Yellow Ticket Luggage Tag */}
-        <div className="mt-1 pl-4 md:pl-8">
-          <div className="bg-[#facc15] text-[#1e3a8a] text-xs md:text-[14.5px] font-black tracking-wider py-3 px-6 pl-11 rounded-r-md rotate-[-2.5deg] shadow-lg shadow-yellow-500/20 relative inline-flex items-center gap-2 select-none">
-            {/* Tag point cutout detail */}
-            <div className="absolute left-0 top-0 bottom-0 w-4 bg-[#facc15] -translate-x-[99%] [clip-path:polygon(100%_0,_0_50%,_100%_100%)]" />
-            {/* Thread hole detail */}
-            <span className="absolute left-3.5 w-3.5 h-3.5 bg-white rounded-full shadow-inner" />
-            
-            <span className="relative z-10">SEAMLESS BUSINESS TRAVEL SOLUTION</span>
+        {/* Yellow Business Travel Tag */}
+        <div className="absolute left-[140px] top-[310px] z-20">
+          <div className="relative inline-flex items-center h-[58px] bg-[#facc15] text-[#173b82] px-[27px] pl-[42px] pr-[30px] rounded-r-[4px] rotate-[3deg] shadow-[0_4px_7px_rgba(0,0,0,0.12)]">
+            <span className="absolute left-0 top-0 bottom-0 w-[25px] -translate-x-[99%] bg-[#facc15] [clip-path:polygon(100%_0,0_50%,100%_100%)]" />
+            <span className="absolute left-[10px] top-1/2 -translate-y-1/2 w-[12px] h-[12px] rounded-full bg-[#3b82f6]" />
+            <span className="text-[15px] font-black tracking-[0.3px] whitespace-nowrap">
+              SEAMLESS BUSINESS TRAVEL SOLUTION
+            </span>
           </div>
         </div>
 
-        {/* Dashed White Curve Loop */}
-        <div className="absolute bottom-[-140px] left-[-10px] w-64 opacity-60 pointer-events-none hidden md:block">
-          <svg className="w-full h-auto" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path 
-              d="M 10 40 C 60 70, 90 10, 140 40 C 190 70, 210 10, 260 40" 
-              stroke="#ffffff" 
-              strokeWidth="2.5" 
-              strokeDasharray="6, 6" 
-              fill="none" 
-            />
-          </svg>
-        </div>
+        {/* Dashed White Curve Line connecting directly into yellow tag's blue hole */}
+        <svg
+          className="absolute left-0 top-[260px] w-[200px] h-[120px] pointer-events-none z-20"
+          viewBox="0 0 200 120"
+          fill="none"
+        >
+          <path
+            d="M 0 32 C 30 55 65 58 95 38 C 118 22 135 38 152 75"
+            stroke="white"
+            strokeWidth="2.5"
+            strokeDasharray="6 6"
+            strokeLinecap="round"
+            opacity="0.95"
+          />
+        </svg>
       </div>
 
-      {/* =========================================================
-          SLIDER INDICATORS
-      ========================================================== */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-2.5 z-30">
-        <button
-          onClick={() => setActiveSlide(0)}
-          className={`h-2.5 rounded-full transition-all duration-300 ${
-            activeSlide === 0 ? 'bg-[#f97316] w-2.5' : 'bg-white/40 hover:bg-white/60 w-2.5'
-          }`}
-          aria-label="Go to slide 1"
-        />
-        <button
-          onClick={() => setActiveSlide(1)}
-          className={`h-2.5 rounded-full transition-all duration-300 ${
-            activeSlide === 1 ? 'bg-[#f97316] w-2.5' : 'bg-white/40 hover:bg-white/60 w-2.5'
-          }`}
-          aria-label="Go to slide 2"
-        />
-        <button
-          onClick={() => setActiveSlide(2)}
-          className={`h-2.5 rounded-full transition-all duration-300 ${
-            activeSlide === 2 ? 'bg-[#f97316] w-10' : 'bg-white/40 hover:bg-white/60 w-8'
-          }`}
-          aria-label="Go to slide 3"
-        />
+      {/* Slider Indicators */}
+      <div className="absolute z-30 bottom-[14px] left-1/2 -translate-x-1/2 flex items-center gap-[4px]">
+        {[0, 1, 2].map((index) => (
+          <button
+            key={index}
+            onClick={() => setActiveSlide(index)}
+            aria-label={`Go to slide ${index + 1}`}
+            className={`h-[8px] rounded-full transition-all duration-300 ${
+              activeSlide === index
+                ? index === 2
+                  ? "w-[40px] bg-[#f97316]"
+                  : "w-[9px] bg-[#f97316]"
+                : "w-[9px] bg-white/80"
+            }`}
+          />
+        ))}
       </div>
     </section>
   );
