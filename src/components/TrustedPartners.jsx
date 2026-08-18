@@ -17,52 +17,43 @@ export default function TrustedPartners() {
           BACKGROUND WATERMARK ACCENTS (Exact Match to Home (1).png)
       ========================================================================= */}
       
-      {/* 1. Soft Orange/Peach Badge Shape (Behind "Partners" text matching exact pink drawn outline) */}
+      {/* 1. Soft Orange/Peach Badge Shape (Behind "Partners" text matching exact green drawn outline) */}
       <div className="absolute top-1 right-12 sm:right-24 md:right-36 z-0 pointer-events-none select-none">
         <svg className="w-32 h-32 sm:w-40 sm:h-40" viewBox="0 0 140 140" fill="none">
           <path
-            d="M 46 15 
+            d="M 45 12 
                H 112 
-               A 16 16 0 0 1 128 31 
+               A 16 16 0 0 1 128 28 
                V 112 
                A 16 16 0 0 1 112 128 
-               H 31 
-               A 16 16 0 0 1 15 112 
-               V 56 
-               A 16 16 0 0 1 31 40 
-               H 46 
+               H 28 
+               A 16 16 0 0 1 12 112 
+               V 54 
+               A 16 16 0 0 1 28 38 
+               H 45 
                Z"
             fill="#fff0eb"
           />
         </svg>
       </div>
 
-      {/* 2. Thick Dashed Capsule Snake Path Track (Matching 9 Pink Segment Marks Exactly) */}
+      {/* 2. Thick Dashed Capsule Snake Path Track (Matching Green Markings Exactly) */}
       <svg
         className="absolute inset-0 w-full h-full pointer-events-none z-0 select-none opacity-90"
         viewBox="0 0 1120 340"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        {/* Main Thick Dashed Capsule Snake Path */}
+        {/* Main Thick Dashed Capsule Snake Path from top-left under Hero to bottom center pin */}
         <path
-          d="M 65 -15 C 60 70, 65 140, 100 195 C 130 240, 220 270, 280 240 C 330 210, 380 80, 470 20 C 530 20, 570 80, 570 165 C 570 225, 540 260, 520 355"
+          d="M 95 10 C 90 75, 95 145, 140 200 C 170 235, 250 250, 310 215 C 350 180, 360 90, 420 30 C 450 15, 510 35, 520 100 C 525 150, 460 215, 380 230 C 340 240, 345 285, 365 345"
           stroke="#f1f5f9"
           strokeWidth="38"
           strokeDasharray="36 68"
           strokeLinecap="round"
           fill="none"
         />
-        {/* Secondary Right Side Dashed Watermark Path */}
-        <path
-          d="M 720 120 C 760 180, 750 250, 710 340"
-          stroke="#f1f5f9"
-          strokeWidth="38"
-          strokeDasharray="36 68"
-          strokeLinecap="round"
-          fill="none"
-          opacity="0.7"
-        />
+
       </svg>
 
       {/* =========================================================================
@@ -199,24 +190,6 @@ export default function TrustedPartners() {
           </div>
         </div>
 
-        {/* Logo 5: Government Emblem of Pakistan */}
-        <div className="group flex-1 min-w-[105px] sm:min-w-0 flex-shrink-0 flex items-center justify-center p-1 sm:p-2 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer">
-          <div className="w-full h-16 sm:h-20 md:h-24 flex items-center justify-center text-slate-600 group-hover:text-slate-900 transition-colors">
-            <svg className="w-full h-full" viewBox="0 0 140 90" fill="none">
-              <path d="M72 10 A6 6 0 1 1 64 16 A5 5 0 1 0 72 10 Z" fill="currentColor"/>
-              <polygon points="72,8 73.5,11 76.5,11 74,13 75,16 72,14 69,16 70,13 67.5,11 70.5,11" fill="currentColor"/>
-              <path d="M56 24 C56 24 70 20 84 24 V46 C84 58 70 64 70 64 C70 64 56 58 56 46 Z" stroke="currentColor" strokeWidth="2.2" fill="none"/>
-              <line x1="70" y1="22" x2="70" y2="62" stroke="currentColor" strokeWidth="1"/>
-              <line x1="57" y1="42" x2="83" y2="42" stroke="currentColor" strokeWidth="1"/>
-              <path d="M48 32 C44 44 52 60 62 66" stroke="currentColor" strokeWidth="2.2" fill="none" strokeLinecap="round"/>
-              <path d="M92 32 C96 44 88 60 78 66" stroke="currentColor" strokeWidth="2.2" fill="none" strokeLinecap="round"/>
-              <path d="M52 70 Q70 75 88 70 L86 76 Q70 81 54 76 Z" fill="currentColor"/>
-              <text x="70" y="75" textAnchor="middle" fill="white" fontSize="4" fontWeight="bold">
-                ایمان اتحاد تنظیم
-              </text>
-            </svg>
-          </div>
-        </div>
 
         {/* Logo 6: Saudi Vision 2030 */}
         <div className="group flex-1 min-w-[105px] sm:min-w-0 flex-shrink-0 flex items-center justify-center p-1 sm:p-2 transition-all duration-300 transform hover:-translate-y-1 cursor-pointer">
