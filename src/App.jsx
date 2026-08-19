@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TrustedPartners from "./components/TrustedPartners";
+import ModernBeautifulSection from "./components/ModernBeautifulSection";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Navbar />
       <Hero />
       <TrustedPartners />
+      <ModernBeautifulSection />
     </div>
   );
 }
