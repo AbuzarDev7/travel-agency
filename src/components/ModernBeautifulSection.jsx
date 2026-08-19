@@ -178,44 +178,12 @@ function TopoBackground() {
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <path
-        d="M -100,120 C 150,50 350,220 750,100 C 1050,0 1250,150 1600,50"
-        stroke="#EED7C5"
-        strokeWidth="1.5"
-        opacity="0.3"
-      />
-      <path
-        d="M -100,220 C 200,120 400,320 800,170 C 1100,70 1300,220 1600,120"
-        stroke="#EED7C5"
-        strokeWidth="1.2"
-        strokeDasharray="4 4"
-        opacity="0.25"
-      />
-      <path
-        d="M -100,320 C 250,220 450,420 850,270 C 1150,170 1350,320 1600,220"
-        stroke="#EED7C5"
-        strokeWidth="1.5"
-        opacity="0.35"
-      />
-      <path
-        d="M -100,420 C 300,320 500,520 900,370 C 1200,270 1400,420 1600,320"
-        stroke="#EED7C5"
-        strokeWidth="1"
-        opacity="0.2"
-      />
-      <path
-        d="M -100,520 C 350,420 550,620 950,470 C 1250,370 1450,520 1600,420"
-        stroke="#EED7C5"
-        strokeWidth="1.8"
-        strokeDasharray="6 3"
-        opacity="0.28"
-      />
-      <path
-        d="M -100,620 C 400,520 600,720 1000,570 C 1300,470 1500,620 1600,520"
-        stroke="#EED7C5"
-        strokeWidth="1.5"
-        opacity="0.3"
-      />
+      <path d="M -100,120 C 150,50 350,220 750,100 C 1050,0 1250,150 1600,50" stroke="#EED7C5" strokeWidth="1.5" opacity="0.3" />
+      <path d="M -100,220 C 200,120 400,320 800,170 C 1100,70 1300,220 1600,120" stroke="#EED7C5" strokeWidth="1.2" strokeDasharray="4 4" opacity="0.25" />
+      <path d="M -100,320 C 250,220 450,420 850,270 C 1150,170 1350,320 1600,220" stroke="#EED7C5" strokeWidth="1.5" opacity="0.35" />
+      <path d="M -100,420 C 300,320 500,520 900,370 C 1200,270 1400,420 1600,320" stroke="#EED7C5" strokeWidth="1" opacity="0.2" />
+      <path d="M -100,520 C 350,420 550,620 950,470 C 1250,370 1450,520 1600,420" stroke="#EED7C5" strokeWidth="1.8" strokeDasharray="6 3" opacity="0.28" />
+      <path d="M -100,620 C 400,520 600,720 1000,570 C 1300,470 1500,620 1600,520" stroke="#EED7C5" strokeWidth="1.5" opacity="0.3" />
     </svg>
   );
 }
@@ -227,13 +195,19 @@ export default function ModernBeautifulSection() {
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
+        @keyframes mbsFloat1 {
+          0%, 100% { transform: translate(0, 0) scale(1); }
+          33% { transform: translate(30px, -40px) scale(1.08); }
+          66% { transform: translate(-20px, 20px) scale(0.95); }
+        }
+
         #modern-beautiful-section {
           width: 100%;
           max-width: 1120px;
           margin: 0 auto;
           padding: 70px 24px 80px;
           position: relative;
-          background: #FFFDFB; /* very soft warm white */
+          background: #FFFDFB;
           font-family: 'Inter', sans-serif;
           overflow: hidden;
           border-radius: 24px;
@@ -378,6 +352,11 @@ export default function ModernBeautifulSection() {
           font-weight: 700;
           color: #1a1a2e;
           line-height: 1.2;
+        }
+
+        /* Pin icon glow on dark bg */
+        .mbs-pin {
+          filter: drop-shadow(0 8px 24px rgba(255,122,26,0.6)) drop-shadow(0 0 40px rgba(255,100,30,0.4));
         }
         .mbs-card-flag {
           width: 20px;
