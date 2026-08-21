@@ -11,7 +11,7 @@ export default function SpecialOffers() {
       rightImg:
         "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80",
       rightAlt: "Dubai Skyline Burj Khalifa",
-      waveD: "M 0 140 Q 300 30 600 180 T 1200 100",
+      waveD: "M 0 130 Q 150 180 300 110 T 600 135 T 900 80 T 1200 120",
     },
     {
       id: 2,
@@ -22,7 +22,7 @@ export default function SpecialOffers() {
       rightImg:
         "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80",
       rightAlt: "Turkey Istanbul Blue Mosque",
-      waveD: "M 0 170 Q 300 40 600 210 T 1200 110",
+      waveD: "M 0 160 Q 150 20 300 160 T 600 190 T 900 70 T 1200 140",
     },
     {
       id: 3,
@@ -33,7 +33,7 @@ export default function SpecialOffers() {
       rightImg:
         "https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?auto=format&fit=crop&w=800&q=80",
       rightAlt: "Baku Azerbaijan Flame Towers",
-      waveD: "M 0 100 Q 300 210 600 60 T 1200 160",
+      waveD: "M 0 100 Q 200 210 450 120 T 900 60 T 1200 150",
     },
   ];
 
@@ -86,11 +86,11 @@ export default function SpecialOffers() {
               >
                 <path
                   d={offer.waveD}
-                  stroke="#d946ef"
+                  stroke="white"
                   strokeWidth="4"
                   strokeDasharray="10 10"
                   strokeLinecap="round"
-                  style={{ filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.18))" }}
+                  style={{ filter: "drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45))" }}
                 />
               </svg>
             </div>
