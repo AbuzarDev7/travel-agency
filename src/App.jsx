@@ -1,10 +1,14 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TrustedPartners from "./components/TrustedPartners";
+<<<<<<< HEAD
 import Destinations from "./components/Destinations";
 import UmrahPackages from "./components/UmrahPackages";
 import PromoOffer from "./components/PromoOffer";
 import InternationalTours from "./components/InternationalTours";
+=======
+import ModernBeautifulSection from "./components/ModernBeautifulSection";
+>>>>>>> 87a2a15905078608e3aab3c6e39522fcb74f0c80
 
 function App() {
   return (
@@ -12,10 +16,14 @@ function App() {
       <Navbar />
       <Hero />
       <TrustedPartners />
+<<<<<<< HEAD
       <Destinations />
       <UmrahPackages />
       <InternationalTours />
       <PromoOffer />
+=======
+      <ModernBeautifulSection />
+>>>>>>> 87a2a15905078608e3aab3c6e39522fcb74f0c80
     </div>
   );
 }
