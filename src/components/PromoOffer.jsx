@@ -2,7 +2,7 @@ import React from "react";
 
 export default function PromoOffer() {
   return (
-    <section className="relative w-full max-w-[1120px] mx-auto px-4 sm:px-6 mt-8 mb-20">
+    <section className="relative w-full max-w-[1200px] mx-auto px-4 sm:px-6 mt-28 sm:mt-36 mb-20">
 
       {/* =====================================================================
           PISA TOWER — Large, centered, floating above the banner

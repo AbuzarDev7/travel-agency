@@ -65,7 +65,7 @@ export default function Destinations() {
   ];
 
   return (
-    <section className="relative w-full max-w-[1120px] mx-auto mt-6 mb-16 px-4 sm:px-6 bg-white overflow-visible">
+    <section className="relative w-full max-w-[1200px] mx-auto mt-6 mb-16 px-4 sm:px-6 bg-white overflow-visible">
       
       {/* Clip path definition for the card notch shape */}
       <svg className="absolute w-0 h-0 pointer-events-none" aria-hidden="true">

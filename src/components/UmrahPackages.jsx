@@ -2,7 +2,7 @@ import React from "react";
 
 export default function UmrahPackages() {
   return (
-    <section className="relative w-full max-w-[1120px] mx-auto mt-6 mb-16 px-4 sm:px-6 bg-white overflow-hidden">
+    <section className="relative w-full max-w-[1200px] mx-auto mt-6 mb-16 px-4 sm:px-6 bg-white overflow-hidden">
 
       {/* =========================================================================
           BACKGROUND WATERMARK ACCENTS

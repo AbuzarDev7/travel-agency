@@ -11,7 +11,7 @@ export default function TrustedPartners() {
   };
 
   return (
-    <section className="relative w-full max-w-[1120px] mx-auto mt-4 mb-10 px-4 sm:px-6 bg-white overflow-hidden">
+    <section className="relative w-full max-w-[1200px] mx-auto mt-4 mb-10 px-4 sm:px-6 bg-white overflow-hidden">
       
       {/* =========================================================================
           BACKGROUND WATERMARK ACCENTS (Exact Match to Home (1).png)

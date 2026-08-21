@@ -19,7 +19,7 @@ export default function Hero() {
   }, [slides.length]);
 
   return (
-    <section className="relative w-full max-w-[1120px] h-[528px] mx-auto mt-6 overflow-visible">
+    <section className="relative w-full max-w-[1200px] h-[528px] mx-auto mt-6 px-4 sm:px-6 overflow-visible">
       {/* SVG ClipPath Defs for Bottom-Left Cutout Notch Curve */}
       <svg className="absolute w-0 h-0 pointer-events-none" aria-hidden="true">
         <defs>
@@ -48,8 +48,9 @@ export default function Hero() {
       {/* Main Hero Slider Container with Custom Clip Path */}
       <div
         className="
-          absolute
-          inset-0
+          relative
+          w-full
+          h-full
           overflow-hidden
           bg-white
           rounded-[30px]

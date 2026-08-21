@@ -22,7 +22,7 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="relative w-full max-w-[1200px] mx-auto px-6 h-24 flex items-center justify-between z-50 bg-white/90">
+    <header className="relative w-full max-w-[1200px] mx-auto px-4 sm:px-6 h-24 flex items-center justify-between z-50 bg-white/90">
       {/* Left: Logo */}
       <div className="flex items-center gap-2 cursor-pointer">
         <img 
