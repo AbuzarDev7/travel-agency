@@ -1,6 +1,10 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import TrustedPartners from "./components/TrustedPartners";
+import Destinations from "./components/Destinations";
+import UmrahPackages from "./components/UmrahPackages";
+import PromoOffer from "./components/PromoOffer";
+import InternationalTours from "./components/InternationalTours";
 
 function App() {
   return (
@@ -8,6 +12,10 @@ function App() {
       <Navbar />
       <Hero />
       <TrustedPartners />
+      <Destinations />
+      <UmrahPackages />
+      <InternationalTours />
+      <PromoOffer />
     </div>
   );
 }
